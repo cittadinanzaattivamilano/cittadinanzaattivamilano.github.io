@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CAMI — Cittadinanza Attiva Milano</title>
+<meta name="description" content="CAMI è un'app civica per segnalare le auto parcheggiate dove non dovrebbero stare a Milano e trasformare le segnalazioni in dati per la città.">
+<meta property="og:title" content="CAMI — Cittadinanza Attiva Milano">
+<meta property="og:description" content="Un'app civica per segnalare la sosta irregolare a Milano e trasformarla in dati per la città.">
+<meta name="theme-color" content="#1c44ff">
+<link rel="preload" href="assets/fonts/FormaDJRBanner-Black.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="wrap top">
+  <a class="mark" href="#">CAMI</a>
+  <nav aria-label="Sezioni">
+    <a href="#come-funziona">Come funziona</a>
+    <a href="#app">L'app</a>
+    <a href="#dati">I dati</a>
+    <a href="#per-chi">Per chi</a>
+    <a href="#contatti">Partecipa</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="wrap hero" aria-labelledby="titolo">
+  <h1 id="titolo" class="wordmark">CAMI</h1>
+  <p class="wordmark-sub">— Cittadinanza Attiva Milano</p>
+  <div class="hero-grid">
+    <span class="tag">Progetto in sviluppo</span>
+    <p class="hero-lead">Un'app per segnalare le auto parcheggiate dove non dovrebbero stare, e trasformare le segnalazioni dei cittadini in dati per la città.</p>
+  </div>
+</section>
+
+<section class="wrap section" aria-labelledby="perche">
+  <p class="section-label"><span>01</span>Perché</p>
+  <div class="section-body">
+    <h2 id="perche" class="h2">Il marciapiede non è un parcheggio</h2>
+    <p class="lead">Chi cammina o pedala a Milano trova ogni giorno auto sui marciapiedi, sulle ciclabili, alle fermate dei mezzi, sugli attraversamenti e davanti alle scuole.</p>
+    <p class="body">CAMI nasce da questo fastidio quotidiano. Rende semplice segnalare e mette insieme le segnalazioni di tutti, così si vede strada per strada dove e a che ora il problema pesa di più, e dove si ripete.</p>
+  </div>
+</section>
+
+<section class="wrap section" id="come-funziona" aria-labelledby="funziona">
+  <p class="section-label"><span>02</span>Come funziona</p>
+  <div class="section-body">
+    <h2 id="funziona" class="h2">Una foto, pochi campi, una mappa</h2>
+    <ol class="tiles tiles-4">
+      <li class="tile">
+        <span class="n">1 di 4</span>
+        <h3>Osservi</h3>
+        <p>Noti un'auto in sosta dove non dovrebbe stare.</p>
+      </li>
+      <li class="tile">
+        <span class="n">2 di 4</span>
+        <h3>Fotografi</h3>
+        <p>Da una a tre foto che documentano l'infrazione.</p>
+      </li>
+      <li class="tile">
+        <span class="n">3 di 4</span>
+        <h3>Segnali</h3>
+        <p>Posizione, categoria, data e ora, numero di veicoli. Quasi tutto si compila da solo.</p>
+      </li>
+      <li class="tile filled">
+        <span class="n">4 di 4</span>
+        <h3>È sulla mappa</h3>
+        <p>La segnalazione entra nei dati pubblici e nei report di CAMI.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="wrap section" id="app" aria-labelledby="lapp">
+  <p class="section-label"><span>03</span>L'app</p>
+  <div class="section-body">
+    <h2 id="lapp" class="h2">Il form di segnalazione</h2>
+    <p class="lead">Una sola schermata, a registro: foto, posizione, categoria, impatto, data e ora. La posizione si prende dal telefono o si cerca sulla mappa.</p>
+    <div class="screens">
+      <figure>
+        <img src="assets/img/form.png" width="880" height="2065" alt="Schermata del form di segnalazione: sezioni Foto, Posizione, Categoria (Marciapiede, Carreggiata, Area verde), Impatto con il numero di veicoli coinvolti, Data e ora, e il pulsante Invia segnalazione.">
+        <figcaption>Form di segnalazione</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/img/mappa.png" width="880" height="1569" alt="Schermata della mappa per scegliere la posizione: uno spillo su Viale Brianza 26 con l'etichetta Usa questo punto e, sotto, un campo di ricerca per via, CAP o quartiere." loading="lazy">
+        <figcaption>Scelta della posizione sulla mappa</figcaption>
+      </figure>
+    </div>
+    <p class="note"><span class="tag">Bozza</span>&nbsp; Schermate di lavoro: la grafica e alcuni campi sono in revisione.</p>
+  </div>
+</section>
+
+<section class="wrap section" aria-labelledby="cosa">
+  <p class="section-label"><span>04</span>Cosa si segnala</p>
+  <div class="section-body">
+    <h2 id="cosa" class="h2">Solo auto dove non dovrebbero stare</h2>
+    <p class="lead">Tre categorie, semplici da scegliere per strada e utili per l'analisi. Non si segnalano i posti destinati alle auto, come gli stalli per disabili o di carico e scarico.</p>
+    <div class="cats">
+      <div class="cat">
+        <h3>Marciapiede</h3>
+        <p>Auto sul marciapiede o in area pedonale, che riducono o bloccano il passaggio.</p>
+      </div>
+      <div class="cat">
+        <h3>Carreggiata</h3>
+        <p>Auto in posizioni che tolgono sicurezza e visibilità.
+          <span class="subs">Doppia fila · Incrocio · Attraversamento pedonale · Corsia riservata, ciclabile o altro · Fermata bus e tram · Altro</span></p>
+      </div>
+      <div class="cat">
+        <h3>Area verde</h3>
+        <p>Auto su aiuole, parterre e superfici verdi non destinate alla sosta.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap section" id="dati" aria-labelledby="datititolo">
+  <p class="section-label"><span>05</span>I dati</p>
+  <div class="section-body">
+    <h2 id="datititolo" class="h2">Dalla segnalazione agli enti</h2>
+    <p class="lead">Ogni segnalazione alimenta una mappa e una dashboard pubbliche. Da lì nascono tre invii.</p>
+    <ul class="tiles tiles-3">
+      <li class="tile">
+        <span class="n">Ogni venerdì</span>
+        <h3>Report settimanale</h3>
+        <p>Un report per ciascun municipio: zone ricorrenti, giorni e fasce orarie più critiche.</p>
+      </li>
+      <li class="tile filled">
+        <span class="n">Una volta al mese</span>
+        <h3>PEC agli enti</h3>
+        <p>Da una casella PEC unica di CAMI, tutte le segnalazioni del mese a Polizia Locale e ATM, ai Municipi per conoscenza e alle Guardie Ecologiche Volontarie per le aree verdi.</p>
+      </li>
+      <li class="tile">
+        <span class="n">Periodica, aperta a tutti</span>
+        <h3>Newsletter</h3>
+        <p>Racconta i numeri, stima quanto si potrebbe incassare se le infrazioni venissero sanzionate e quanti metri quadri di spazio pubblico restano occupati.</p>
+      </li>
+    </ul>
+    <p class="body">Chi vuole può anche scrivere direttamente all'ente: l'app apre una mail con destinatari, oggetto e testo già compilati, che si possono modificare prima dell'invio. I dati restano a disposizione di associazioni e comitati di quartiere.</p>
+    <p class="note">Le foto documentano l'infrazione. Diventano pubbliche, sulla mappa e nella pagina di ogni segnalazione, solo con targhe e volti oscurati e conservazione a norma. I dati sono anonimi e aggregati.</p>
+  </div>
+</section>
+
+<section class="wrap section" id="per-chi" aria-labelledby="perchi">
+  <p class="section-label"><span>06</span>Per chi</p>
+  <div class="section-body">
+    <h2 id="perchi" class="h2">Dati utili a chi vive il quartiere</h2>
+    <p class="lead">Una segnalazione da sola si perde. Messe insieme, mostrano dove il problema si ripete e a che ora, e danno basi concrete a chi chiede un cambiamento.</p>
+    <ul class="tiles tiles-3">
+      <li class="tile">
+        <span class="n">Cittadini</span>
+        <h3>Segnalare in pochi secondi</h3>
+        <p>Una foto e pochi campi. Vedi la tua via sulla mappa e sai che la segnalazione arriva agli enti, insieme a quelle degli altri.</p>
+      </li>
+      <li class="tile">
+        <span class="n">Comitati e associazioni</span>
+        <h3>Numeri per il quartiere</h3>
+        <p>Strade, giorni e orari più critici, report per municipio. Da portare in assemblea, nelle richieste al Municipio e nelle campagne.</p>
+      </li>
+      <li class="tile">
+        <span class="n">Municipi ed enti</span>
+        <h3>Un quadro ordinato</h3>
+        <p>Una PEC al mese con tutte le segnalazioni, invece di richieste sparse. Un aiuto per capire dove servono controlli e interventi.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="wrap section" aria-labelledby="chi">
+  <p class="section-label"><span>07</span>Chi siamo</p>
+  <div class="section-body">
+    <h2 id="chi" class="h2">Un gruppo di volontari</h2>
+    <p class="lead">Cittadine e cittadini di Milano, organizzati in team: design, dati, sviluppo, legale, comunicazione.</p>
+    <p class="body">Abbiamo definito il servizio e le regole di funzionamento. Ora ogni team sta pianificando la propria parte di lavoro, in vista del lancio dell'app su web e negli store.</p>
+  </div>
+</section>
+
+<div class="band" id="contatti">
+  <section class="wrap section" aria-labelledby="cerchiamo">
+    <p class="section-label"><span>08</span>Partecipa</p>
+    <div class="section-body">
+      <h2 id="cerchiamo" class="h2">Come partecipare</h2>
+      <ul class="asks">
+        <li><b>Segui il progetto</b><span>Seguici sui social per sapere quando esce l'app e iniziare a segnalare dal primo giorno.</span></li>
+        <li><b>Entra nel gruppo</b><span>Cerchiamo volontari per design, dati, sviluppo, legale e comunicazione. Anche poche ore al mese aiutano.</span></li>
+        <li><b>Porta CAMI nel tuo quartiere</b><span>Invitaci a un incontro del tuo comitato, della tua associazione o della tua scuola: veniamo a raccontare il progetto.</span></li>
+        <li><b>Collabora</b><span>Associazioni e gruppi possono far conoscere l'app, darci consigli e usare i dati nelle proprie iniziative.</span></li>
+      </ul>
+      <div class="contacts">
+        <p><b>Scrivici</b><a href="mailto:cittadinanzaattivamilano@gmail.com">cittadinanzaattivamilano@gmail.com</a></p>
+        <p><b>Seguici</b>cami.osserva su <a href="https://www.instagram.com/cami.osserva/">Instagram</a>, Facebook, X, TikTok e Substack</p>
+      </div>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<footer class="wrap foot">
+  <span>CAMI — Cittadinanza Attiva Milano · <a href="mailto:cittadinanzaattivamilano@gmail.com">cittadinanzaattivamilano@gmail.com</a></span>
+  <span>Progetto civico di volontari · Milano</span>
+</footer>
+
+</body>
+</html>
