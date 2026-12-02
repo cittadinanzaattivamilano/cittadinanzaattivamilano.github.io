@@ -12,9 +12,9 @@ Sito statico: `index.html`, `assets/style.css`, i font in `assets/fonts/` e le s
 
 ## Dominio camimilano.it
 
-Il file `CNAME` dice già a GitHub Pages di servire il sito su `camimilano.it`.
+Il file `CNAME` dice a GitHub Pages di servire il sito su `www.camimilano.it`; chi apre `camimilano.it` viene reindirizzato lì.
 
-1. In **Settings › Pages › Custom domain** scrivi `camimilano.it` e salva.
+1. In **Settings › Pages › Custom domain** scrivi `www.camimilano.it` e salva.
 2. Dal pannello DNS del registrar di camimilano.it crea quattro record **A** per il dominio principale (`@`):
    `185.199.108.153` · `185.199.109.153` · `185.199.110.153` · `185.199.111.153`
 3. Crea un record **CNAME** per `www` che punta a `<utente>.github.io`.
