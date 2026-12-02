@@ -1,16 +1,14 @@
-/* CAMI — Cittadinanza Attiva Milano
-   Stili dal design system CAMI: bianco e blu, filetti da 1px, angoli vivi,
-   Forma DJR per le informazioni, Publico Text per la voce. */
+/* CAMI — Cittadinanza Attiva Milano */
 
-@font-face { font-family: "Forma DJR Banner";  src: url(fonts/FormaDJRBanner-Black.woff2) format("woff2");  font-weight: 900; font-display: swap; }
-@font-face { font-family: "Forma DJR Display"; src: url(fonts/FormaDJRDisplay-Bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
-@font-face { font-family: "Forma DJR Deck";    src: url(fonts/FormaDJRDeck-Medium.woff2) format("woff2");  font-weight: 500; font-display: swap; }
-@font-face { font-family: "Forma DJR Deck";    src: url(fonts/FormaDJRDeck-Bold.woff2) format("woff2");    font-weight: 700; font-display: swap; }
-@font-face { font-family: "Forma DJR Text";    src: url(fonts/FormaDJRText-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
-@font-face { font-family: "Forma DJR Text";    src: url(fonts/FormaDJRText-Bold.woff2) format("woff2");    font-weight: 700; font-display: swap; }
-@font-face { font-family: "Forma DJR Micro";   src: url(fonts/FormaDJRMicro-Bold.woff2) format("woff2");   font-weight: 700; font-display: swap; }
-@font-face { font-family: "Publico Text";      src: url(fonts/PublicoText-Roman.woff2) format("woff2");    font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: "Publico Text";      src: url(fonts/PublicoText-Italic.woff2) format("woff2");   font-weight: 400; font-style: italic; font-display: swap; }
+@font-face { font-family: "Cami01 Banner";  src: url(fonts/Cami01-Banner.woff2) format("woff2");  font-weight: 900; font-display: swap; }
+@font-face { font-family: "Cami01 Display"; src: url(fonts/Cami01-Display.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+@font-face { font-family: "Cami01 Deck";    src: url(fonts/Cami01-Deck-Medium.woff2) format("woff2");  font-weight: 500; font-display: swap; }
+@font-face { font-family: "Cami01 Deck";    src: url(fonts/Cami01-Deck-Bold.woff2) format("woff2");    font-weight: 700; font-display: swap; }
+@font-face { font-family: "Cami01 Text";    src: url(fonts/Cami01-Text-Regular.woff2) format("woff2"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Cami01 Text";    src: url(fonts/Cami01-Text-Bold.woff2) format("woff2");    font-weight: 700; font-display: swap; }
+@font-face { font-family: "Cami01 Micro";   src: url(fonts/Cami01-Micro.woff2) format("woff2");   font-weight: 700; font-display: swap; }
+@font-face { font-family: "Cami02";      src: url(fonts/Cami02-Regular.woff2) format("woff2");    font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Cami02";      src: url(fonts/Cami02-Italic.woff2) format("woff2");   font-weight: 400; font-style: italic; font-display: swap; }
 
 :root {
   --white: #ffffff;
@@ -30,12 +28,12 @@
   --on-blue: var(--white);
   --tint: var(--blue-50);
 
-  --f-banner: "Forma DJR Banner", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --f-display: "Forma DJR Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --f-deck: "Forma DJR Deck", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --f-text: "Forma DJR Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --f-micro: "Forma DJR Micro", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --f-serif: "Publico Text", Georgia, serif;
+  --f-banner: "Cami01 Banner", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --f-display: "Cami01 Display", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --f-deck: "Cami01 Deck", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --f-text: "Cami01 Text", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --f-micro: "Cami01 Micro", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --f-serif: "Cami02", Georgia, serif;
 
   --gutter: 24px;
   --margin: 24px;

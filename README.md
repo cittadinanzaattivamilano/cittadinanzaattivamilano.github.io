@@ -22,4 +22,4 @@ Il file `CNAME` dice a GitHub Pages di servire il sito su `www.camimilano.it`; c
 
 ## Font
 
-Forma DJR e Publico Text sono font commerciali con licenza di CAMI, che copre l'uso web. Non riutilizzarli fuori dai materiali di CAMI.
+I font in `assets/fonts` sono i caratteri del marchio CAMI, con licenza di CAMI che copre l'uso web. Non riutilizzarli fuori dai materiali di CAMI.
