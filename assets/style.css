@@ -106,6 +106,7 @@ ul, ol { padding: 0; list-style: none; }
 .btn:hover { background: var(--blue-700); border-color: var(--blue-700); color: var(--on-blue); }
 .btn-line { background: var(--surface); color: var(--ink); border-color: var(--line); }
 .btn-line:hover { background: var(--tint); color: var(--ink-hover); border-color: var(--line); }
+.hero-note { font: 400 15px/22px var(--f-text); margin-top: 12px; max-width: 34em; }
 .btn-sm { min-height: 44px; padding: 0 18px; font-size: 16px; }
 .btn:focus-visible { outline: 2px solid var(--blue-700); outline-offset: 2px; }
 .tag {
