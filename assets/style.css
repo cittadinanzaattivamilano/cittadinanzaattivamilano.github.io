@@ -160,7 +160,6 @@ ul, ol { padding: 0; list-style: none; }
   margin-top: 48px; align-items: start;
 }
 .screens figure:nth-child(2) { margin-top: 64px; }
-.screens figure:nth-child(3) { margin-top: 128px; }
 .screens img { width: 100%; border: 1px solid var(--line); background: var(--white); }
 .screens figcaption { font: 400 13px/18px var(--f-text); margin-top: 12px; }
 
@@ -250,9 +249,9 @@ ul, ol { padding: 0; list-style: none; }
   .tiles-4 { grid-template-columns: repeat(2, 1fr); }
   .tiles-3 { grid-template-columns: 1fr; }
   .hero-text { grid-column: 1 / -1; }
-  .screens { grid-template-columns: repeat(3, 70%); overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 8px; }
+  .screens { grid-template-columns: repeat(2, 70%); overflow-x: auto; scroll-snap-type: x mandatory; gap: 12px; padding-bottom: 8px; }
   .screens figure { scroll-snap-align: start; }
-  .screens figure:nth-child(2), .screens figure:nth-child(3) { margin-top: 0; }
+  .screens figure:nth-child(2) { margin-top: 0; }
   .steps b, .steps div { grid-column: 1 / -1; }
   .steps li { row-gap: 4px; }
   .dash-bar em { display: none; }
